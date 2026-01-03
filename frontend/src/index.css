@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Playful Teal/Purple Palette */
+  --font-sans: 'DM Sans', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+
+  --background: 210 20% 98%;
+  --foreground: 224 71% 4%;
+  
+  --card: 0 0% 100%;
+  --card-foreground: 224 71% 4%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 224 71% 4%;
+  
+  /* Vibrant Primary: Electric Indigo */
+  --primary: 255 92% 58%;
+  --primary-foreground: 210 40% 98%;
+  
+  /* Secondary: Soft Teal */
+  --secondary: 172 66% 50%;
+  --secondary-foreground: 224 71% 4%;
+  
+  --muted: 220 14% 96%;
+  --muted-foreground: 220 8% 46%;
+  
+  --accent: 280 60% 95%;
+  --accent-foreground: 255 92% 58%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
+  --ring: 255 92% 58%;
+  
+  --radius: 1rem;
+}
+
+.dark {
+  --background: 224 71% 4%;
+  --foreground: 210 40% 98%;
+  
+  --card: 224 71% 6%;
+  --card-foreground: 210 40% 98%;
+  
+  --popover: 224 71% 6%;
+  --popover-foreground: 210 40% 98%;
+  
+  --primary: 263 70% 50%;
+  --primary-foreground: 210 40% 98%;
+  
+  --secondary: 172 66% 40%;
+  --secondary-foreground: 210 40% 98%;
+  
+  --muted: 215 27% 17%;
+  --muted-foreground: 215 20% 65%;
+  
+  --accent: 215 27% 17%;
+  --accent-foreground: 210 40% 98%;
+  
+  --destructive: 0 62% 30%;
+  --destructive-foreground: 210 40% 98%;
+  
+  --border: 215 27% 17%;
+  --input: 215 27% 17%;
+  --ring: 263 70% 50%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight;
+  }
+}
+
+/* Custom Gradients and Utilities */
+.bg-gradient-brand {
+  @apply bg-gradient-to-br from-[#7C3AED] to-[#2DD4BF];
+}
+
+.text-gradient-brand {
+  @apply bg-clip-text text-transparent bg-gradient-to-br from-[#7C3AED] to-[#2DD4BF];
+}
+
+/* Scrollbar hiding for horizontal scrolls */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

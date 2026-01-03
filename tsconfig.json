@@ -1,0 +1,30 @@
+{
+  "include": ["frontend/src/**/*", "models/**/*", "routes/**/*", "backend/**/*", "utils/**/*"],
+  "exclude": ["node_modules", "build", "dist", "**/*.test.ts"],
+  "compilerOptions": {
+    "incremental": true,
+    "tsBuildInfoFile": "./node_modules/typescript/tsbuildinfo",
+    "noEmit": true,
+    "module": "ESNext",
+    "strict": true,
+    "lib": ["esnext", "dom", "dom.iterable"],
+    "jsx": "preserve",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "moduleResolution": "bundler",
+    "baseUrl": ".",
+    "types": ["node", "vite/client"],
+    "paths": {
+      "@components/*": ["./frontend/src/components/*"],
+      "@pages/*": ["./frontend/src/pages/*"],
+      "@hooks/*": ["./frontend/src/hooks/*"],
+      "@lib/*": ["./frontend/src/lib/*"],
+      "@models/*": ["./models/*"],
+      "@routes/*": ["./routes/*"],
+      "@backend/*": ["./backend/*"],
+      "@utils/*": ["./utils/*"],
+      "@assets/*": ["./attached_assets/*"]
+    }
+  }
+}
